@@ -1,6 +1,6 @@
 Welcome to the touchBar wiki!
 
-This app was released on 30
+![TouchApp](https://github.com/osmaroi/touchBar/blob/master/logo.png?raw=true)
 
 
 Recomendaciones para el desarrollo:
