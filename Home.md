@@ -1,6 +1,6 @@
 Welcome to the touchBar wiki!
 
-
+This app was released on 30
 
 
 Recomendaciones para el desarrollo:
